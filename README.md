@@ -1,8 +1,8 @@
-# 🎓 Student Management System
+#  Student Management System
 
 A simple **Student Management System** built using **Python** and **Object-Oriented Programming (OOP)**.
 
-## 🚀 Features
+##  Features
 
 - Add Student Details
 - View All Students
@@ -18,7 +18,7 @@ A simple **Student Management System** built using **Python** and **Object-Orien
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python 3
 - Object Oriented Programming (OOP)
@@ -27,44 +27,19 @@ A simple **Student Management System** built using **Python** and **Object-Orien
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
-```text
+
 Student-Management-System/
 │
 ├── student.py
 ├── main.py
 ├── README.md
 └── .gitignore
-```
 
----
 
-## ▶️ How to Run
+##  Sample Menu
 
-1. Clone this repository
-
-```bash
-git clone https://github.com/yourusername/Student-Management-System.git
-```
-
-2. Open the project folder
-
-```bash
-cd Student-Management-System
-```
-
-3. Run the project
-
-```bash
-python main.py
-```
-
----
-
-## 📌 Sample Menu
-
-```text
 ===== STUDENT MANAGEMENT SYSTEM =====
 
 1. Add Student
@@ -77,11 +52,8 @@ python main.py
 8. Display Failed Students
 9. Total Student Count
 10. Exit
-```
 
----
-
-## 📚 Concepts Used
+##  Concepts Used
 
 - Classes and Objects
 - Constructors (`__init__`)
@@ -91,9 +63,8 @@ python main.py
 - Conditional Statements
 - OOP Principles
 
----
 
-## 🌟 Future Improvements
+##  Future Improvements
 
 - Store data in CSV/JSON files
 - Add GUI using Tkinter
@@ -102,8 +73,8 @@ python main.py
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Vennela Jalari**
 
-If you like this project, don't forget to ⭐ the repository!
+If you like this project, don't forget to  the repository!
